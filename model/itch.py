@@ -20,14 +20,7 @@ def parse(data: bytes) -> list[dict]:
 
         pos = pos + length + 2
     return orders
-        
-data = bytes.fromhex(
-    "00 24 41 00 01 00 00 1f 1a ce d9 f0 00 00 00 00 00 00 00 03 e9"
-    "42 00 00 01 2c 41 41 50 4c 20 20 20 20 00 1c ea 58"
-    "00 17 58 00 01 00 00 1f 1a ce d9 f1 f4 00 00 00 00 00 00 03 e9"
-    "00 00 00 64"
-    "00 24 41 00 02 00 00 1f 1a ce d9 f0 00 00 00 00 00 00 00 03 ea"
-    "53 00 00 00 32 46 20 20 20 20 20 20 20 00 01 e2 08"
-)
-print(parse(data))
+
+
+
     
