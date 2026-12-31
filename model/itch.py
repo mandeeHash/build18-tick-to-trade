@@ -1,4 +1,4 @@
-def parse(data):
+def parse(data: bytes) -> list[dict]:
     orders = []
     pos = 0
     
