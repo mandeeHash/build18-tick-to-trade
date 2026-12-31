@@ -1,5 +1,4 @@
 import random
-from itch import parse
 
 STOCKS = [b"AAPL", b"AAP", b"NVDA", b"GOOG", b"GOOGL", b"AMD", b"GM", b"F"]
 
@@ -47,8 +46,6 @@ def make_random(n: int, seed: int) -> tuple[bytes, list[dict]]:
 
     return message, orders
         
-data, expected = make_random(1000, 1)
-print(parse(data) == expected)
 
 
 
